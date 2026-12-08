@@ -1,0 +1,17 @@
+name: habit_streak
+description: Reminder de obiceiuri cu streak-uri.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.2
+  flutter_local_notifications: 17.2.4
+  timezone: ^0.9.4
+
+flutter:
+  uses-material-design: true
